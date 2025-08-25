@@ -104,15 +104,7 @@ const Team: React.FC = () => {
       teamRole:
         '“In the maritime industry, the clock follows the ship — safety and service always come first.”',
     },
-    {
-      name: 'Mr. Satyajeet Ghole',
-      qualification: '',
-      role: 'Head of Global Operations – Maritime Compliance & Lab Services',
-      summary:
-        'An IT engineering professional with a strong foundation in operations management, Satyajeet has 7+ years of experience leading backend processes, logistics coordination, and compliance workflows for global laboratories. His expertise ensures seamless execution of drug and alcohol testing programs, timely project delivery, and the development of reliable global manpower networks — all while maintaining the highest standards of maritime safety and operational excellence.',
-      teamRole:
-        '“Time zones dont slow us down - they challenge us to be faster.”',
-    },
+ 
     {
       name: 'Mr. Vincenzo',
       qualification: '',
@@ -122,15 +114,7 @@ const Team: React.FC = () => {
       teamRole:
         '“When the world is your field, every connection counts — and every second matters.”',
     },
-    {
-      name: 'Mr. Viky',
-      qualification: '',
-      role: 'Head of Global Operations & Logistics',
-      summary:
-        'Mr. Viky leads global operations and logistics with a strong commitment to efficiency, compliance, and timely service delivery. He plays a key role in optimizing international supply chains, ensuring seamless movement of critical materials and test kits across unrestricted regions.\n\nWith a focus on precision, coordination, and global reach, he ensures that operational workflows support the highest standards of service reliability and responsiveness.',
-      teamRole:
-        '“Efficient operations, seamless delivery — powering global healthcare access.”',
-    },
+ 
     {
       name: 'Mr. Peter Rodrigs',
       qualification: '',
